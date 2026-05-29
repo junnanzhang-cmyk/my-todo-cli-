@@ -1,0 +1,13 @@
+{
+  "name": "my-todo-cli",
+  "version": "1.0.0",
+  "description": "A simple command-line todo tool",
+  "main": "todo.js",
+  "bin": {
+    "todo": "./todo.js"
+  },
+  "scripts": {
+    "start": "node todo.js"
+  },
+  "license": "MIT"
+}
